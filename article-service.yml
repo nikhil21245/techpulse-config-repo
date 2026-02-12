@@ -13,9 +13,6 @@ spring:
       ddl-auto: update
     show-sql: true
 
-  application:
-    name: ARTICLE-SERVICE
-
 eureka:
   client:
     service-url:
