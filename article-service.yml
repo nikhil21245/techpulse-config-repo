@@ -6,6 +6,15 @@ spring:
     url: jdbc:mysql://localhost:3306/techpulse_article_db
     username: root
     password: Nikhil@123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  application:
+    name: ARTICLE-SERVICE
 
 eureka:
   client:
